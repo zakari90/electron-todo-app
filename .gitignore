@@ -9,6 +9,8 @@
 /coverage
 #build
 /release-builds
+test
+/test
 # production
 /build
 
